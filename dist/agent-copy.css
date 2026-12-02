@@ -1,0 +1,73 @@
+agent-copy .copy-button { white-space: nowrap; }
+
+agent-copy .copy-label {
+  position: relative;
+  display: inline-grid;
+  text-align: center;
+}
+
+agent-copy :is(.copy-idle, .copy-success) { grid-area: 1 / 1; }
+
+agent-copy :is(.copy-success, .copy-agent-logos),
+agent-copy.is-copied .copy-idle { visibility: hidden; }
+
+agent-copy.is-copied .copy-success { visibility: visible; }
+
+agent-copy .copy-agent-logos {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  pointer-events: none;
+}
+
+agent-copy .copy-agent-logos img {
+  display: block;
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+agent-copy:not(.preview-dismissed, .is-copied) .copy-button:focus-visible .copy-idle { visibility: hidden; }
+agent-copy:not(.preview-dismissed, .is-copied) .copy-button:focus-visible .copy-agent-logos { visibility: visible; }
+
+@media (hover: hover) {
+  agent-copy:not(.preview-dismissed, .is-copied) .copy-button:hover .copy-idle { visibility: hidden; }
+  agent-copy:not(.preview-dismissed, .is-copied) .copy-button:hover .copy-agent-logos { visibility: visible; }
+}
+
+agent-copy .copy-idle,
+agent-copy .copy-agent-logos,
+agent-copy .copy-agent-logos img {
+  transition: opacity 180ms ease, transform 230ms cubic-bezier(.22,.7,.3,1), visibility 230ms;
+}
+
+agent-copy .copy-idle { opacity:1; transform:translateY(0); }
+agent-copy .copy-agent-logos { opacity:0; transform:translateY(4px); }
+agent-copy .copy-agent-logos img { transform:translateY(6px) scale(.88); }
+agent-copy .copy-agent-logos img:nth-child(2) { transition-delay:30ms; }
+agent-copy .copy-agent-logos img:nth-child(3) { transition-delay:60ms; }
+
+agent-copy:not(.preview-dismissed,.is-copied) .copy-button:focus-visible .copy-idle {
+  opacity:0; transform:translateY(-4px);
+}
+agent-copy:not(.preview-dismissed,.is-copied) .copy-button:focus-visible .copy-agent-logos,
+agent-copy:not(.preview-dismissed,.is-copied) .copy-button:focus-visible .copy-agent-logos img {
+  opacity:1; transform:translateY(0) scale(1);
+}
+
+@media (hover:hover) {
+  agent-copy:not(.preview-dismissed,.is-copied) .copy-button:hover .copy-idle {
+    opacity:0; transform:translateY(-4px);
+  }
+  agent-copy:not(.preview-dismissed,.is-copied) .copy-button:hover .copy-agent-logos,
+  agent-copy:not(.preview-dismissed,.is-copied) .copy-button:hover .copy-agent-logos img {
+    opacity:1; transform:translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  agent-copy :is(.copy-idle,.copy-agent-logos,.copy-agent-logos img) { transition:none; }
+}

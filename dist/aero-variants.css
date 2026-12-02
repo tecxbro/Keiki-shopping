@@ -1,0 +1,378 @@
+/* Alternate campaign themes. */
+[data-aero-variant] .mast,
+[data-aero-variant] .studio {
+  --hero-ink: #173b52;
+  --hero-accent: #126b91;
+  --copy-edge: #166396;
+  --copy-gloss: linear-gradient(#79c9f2 0%, #2e76aa 37%, #226291 49%, #19548a 51%, #2c77aa 100%);
+  --hero-gutter: clamp(26px, 8vw, 150px);
+  --handset-width: clamp(290px, 25vw, 356px);
+  --handset-x: 72%;
+  --handset-top: max(9%, calc(100% - var(--handset-width) * 1.91));
+  color: var(--hero-ink);
+}
+
+[data-aero-variant] .mast {
+  background: linear-gradient(#fcffff, #e6f3fa 51%, #cce6f3 53%, #e7f6fd);
+  border-bottom-color: #6595ae76;
+  box-shadow: inset 0 1px #fff, 0 2px 8px #11314822;
+}
+
+[data-aero-variant] .studio {
+  height: clamp(585px, calc(100svh - 68px), 940px);
+  background: #d8eefa;
+}
+
+[data-aero-variant] .intro {
+  position: absolute;
+  z-index: 3;
+  top: 49%;
+  left: var(--hero-gutter);
+  width: min(47%, 640px);
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  transform: translateY(-50%);
+  text-align: left;
+}
+
+[data-aero-variant] .studio h1 {
+  font-family: "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+  font-size: clamp(40px, 5.1vw, 83px);
+  font-weight: 500;
+  letter-spacing: -.065em;
+  line-height: .99;
+}
+
+[data-aero-variant] .studio h1 em { color: var(--hero-accent); }
+
+[data-aero-variant] .studio .actions {
+  justify-content: flex-start;
+  gap: 10px;
+  margin-top: 27px;
+}
+
+[data-aero-variant] .studio .copy-button,
+[data-aero-variant] .studio .keiki-link {
+  border: 1px solid var(--copy-edge);
+  border-radius: 7px;
+  min-height: 42px;
+  box-shadow: inset 0 1px 1px #fff9, 0 2px 3px #102d4933;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-weight: 600;
+}
+
+[data-aero-variant] .studio .copy-button {
+  background: var(--copy-gloss);
+  text-shadow: 0 1px #082a57a3;
+}
+
+[data-aero-variant] .studio .keiki-link {
+  background: linear-gradient(#fff, #eaf6fa 49%, #cddfe8 51%, #e7f2fa);
+  border-color: #678fa7;
+  color: #20435e;
+}
+
+[data-aero-variant] .studio .actions :is(button, a):hover { filter: brightness(1.075); }
+[data-aero-variant] .studio .set { background: transparent; }
+
+[data-aero-variant] .studio .optics {
+  inset: 0;
+  background: var(--hero-art, none) center / cover no-repeat;
+  mask-image: none;
+}
+
+[data-aero-variant] .studio .receiver {
+  top: var(--handset-top);
+  left: var(--handset-x);
+  width: var(--handset-width);
+  filter: drop-shadow(0 12px 17px #081e3970);
+}
+
+[data-aero-variant] .studio .shelf { display: none; }
+
+
+/* Meadow. A broad sky and a beveled glass card recall desktop launch pages. */
+[data-aero-variant="v1"] .studio {
+  --hero-art: linear-gradient(90deg, #d9f2f5a9, #d9f2f52e 47%, #107ca000), url("./assets/aero-variants/meadow.webp");
+  --hero-ink: #143c44;
+  --hero-accent: #175f45;
+  --copy-edge: #326838;
+  --copy-gloss: linear-gradient(#86bd70, #427735 36%, #36642c 49%, #285728 51%, #3c7437);
+}
+[data-aero-variant="v1"] .intro {
+  width: min(48%, 645px);
+  padding: clamp(24px, 3vw, 46px);
+  border: 1px solid #f8ffffed;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #f9fffcf3, #eaf9eef0 48%, #d2efdbd9);
+  box-shadow: inset 0 1px 2px #fff, 0 0 0 1px #4c84795e, 0 22px 64px #0e473c45;
+}
+[data-aero-variant="v1"] .studio h1 { font-size: clamp(39px, 4.4vw, 73px); text-shadow: 0 1px #fff; }
+[data-aero-variant="v1"] .studio .optics { background-position: center 58%; }
+
+/* Water. Large caustics and a low, quiet pool of colour behind the copy. */
+[data-aero-variant="v2"] .mast {
+  color: #e3fcff;
+  background: linear-gradient(#2d747b, #15515e 50%, #0b3b46 52%, #135461);
+  border-color: #82c7cf8a;
+  box-shadow: inset 0 1px #d4ffff52, 0 2px 8px #021e2566;
+}
+[data-aero-variant="v2"] .mast .brand img,
+[data-aero-variant="v3"] .mast .brand img { filter: brightness(0) invert(1); }
+[data-aero-variant="v2"] .studio {
+  --hero-art: linear-gradient(90deg, #073843 0%, #075360bd 38%, #052e4205 77%), url("./assets/aero-variants/water.webp");
+  --hero-ink: #fff;
+  --hero-accent: #aef5eb;
+  --copy-edge: #42857e;
+  --copy-gloss: linear-gradient(#71c5bf, #347570 36%, #286563 49%, #12525c 51%, #2a7779);
+  background: #0a4a58;
+}
+[data-aero-variant="v2"] .studio h1 { text-shadow: 0 2px 6px #062d488c; }
+[data-aero-variant="v2"] .studio .receiver { filter: drop-shadow(0 8px 20px #011b32a6); }
+
+/* Aurora. An inset display with the highlights of a midnight electronics ad. */
+[data-aero-variant="v3"] .mast {
+  color: #f0f6ff;
+  background: linear-gradient(#303c53, #161e31 49%, #0d150f 50%, #202e48);
+  border-color: #475871;
+  box-shadow: inset 0 1px #a5c1ed63, 0 2px 8px #010d2a40;
+}
+[data-aero-variant="v3"] .studio {
+  --hero-art: linear-gradient(90deg, #08122f9e, transparent 68%), url("./assets/aero-variants/aurora.webp");
+  --hero-ink: #f2f8ff;
+  --hero-accent: #a5dafa;
+  --hero-gutter: clamp(35px, 10vw, 160px);
+  --copy-edge: #437caf;
+  --copy-gloss: linear-gradient(#84b8eb, #396ca9 36%, #315f9a 49%, #1e4e8a 51%, #3469a2);
+  --handset-top: max(8%, calc(100% - var(--handset-width) * 1.96));
+  background: radial-gradient(ellipse at 50% 0%, #344359, #141e29 60%, #202b3c);
+}
+[data-aero-variant="v3"] .studio .set {
+  inset: 19px clamp(12px, 2.7vw, 44px) 0;
+  border: 1px solid #7492b8;
+  border-bottom: 0;
+  border-radius: 17px 17px 0 0;
+  box-shadow: 0 0 0 4px #101c30, 0 0 0 5px #4c5b70, 0 14px 48px #02091fa7;
+}
+[data-aero-variant="v3"] .studio .optics {
+  border-radius: inherit;
+  box-shadow: inset 0 1px 1px #e6f6ffab, inset 0 0 46px #020e495e;
+}
+
+/* Sky. The centred, silver-and-blue welcome panel follows a web portal layout. */
+html[data-aero-variant="v4"] {
+  --sky-ink: #173b52;
+  --sky-accent: #126b91;
+  --sky-cloud: #e7f5ff;
+  --sky-horizon: #bfdff8;
+  --sky-footer: #cbe7fa;
+  background: var(--sky-footer);
+  color: var(--sky-ink);
+}
+
+[data-aero-variant="v4"] .studio {
+  --hero-art: linear-gradient(#e7f6ffc7, #d0edff42 62%, #d4eeff04), url("./assets/aero-variants/sky.webp");
+  --sky-phone-width: clamp(224px, min(22vw, 27.2svh), 274px);
+  display: grid;
+  justify-items: center;
+  gap: clamp(20px, 2.7vh, 30px);
+  height: auto;
+  padding: clamp(24px, 3.5vh, 40px) 0 0;
+  background: #b6dcfb;
+}
+
+[data-aero-variant="v4"] .studio .intro {
+  position: relative;
+  inset: auto;
+  width: min(calc(100% - 32px), 820px);
+  text-align: center;
+  transform: none;
+}
+
+[data-aero-variant="v4"] .studio h1 {
+  font-size: clamp(36px, 4.3vw, 66px);
+  text-shadow: 0 1px #fff;
+}
+[data-aero-variant="v4"] .studio .hero-benefit { text-shadow: 0 1px #ffffff85; }
+[data-aero-variant="v4"] .studio .actions { justify-content: center; margin-top: 16px; }
+[data-aero-variant="v4"] .studio .copy-button,
+[data-aero-variant="v4"] .studio .keiki-link { border-radius: 20px; }
+
+[data-aero-variant="v4"] .studio .set {
+  position: static;
+  z-index: auto;
+  width: 100%;
+  overflow: visible;
+}
+[data-aero-variant="v4"] .studio .optics { background-position: center 45%; }
+[data-aero-variant="v4"] .studio .set::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: auto 0 0;
+  height: 38%;
+  pointer-events: none;
+  background:
+    linear-gradient(to top, var(--sky-cloud) 4%, transparent 88%),
+    radial-gradient(ellipse at 50% 98%, #ffffffd9, transparent 68%);
+}
+
+[data-aero-variant="v4"] .sky-stage {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  justify-items: center;
+  padding-bottom: clamp(26px, 4vw, 58px);
+}
+[data-aero-variant="v4"] .sky-stage .receiver {
+  position: relative;
+  z-index: 2;
+  inset: auto;
+  width: var(--sky-phone-width);
+  transform: none;
+  filter: drop-shadow(0 8px 10px #16395560);
+}
+[data-aero-variant="v4"] .sky-stage .shelf {
+  position: relative;
+  z-index: 1;
+  display: block;
+  inset: auto;
+  width: min(calc(100% - 32px), calc(var(--sky-phone-width) + 110px));
+  height: 31px;
+  margin-top: -6px;
+  border: 1px solid #82accb;
+  border-radius: 50% / 42%;
+  background: linear-gradient(#f2fcff 0%, #c1e3fa 43%, #85b7da 51%, #c6e8fc 77%, #8cb6d4);
+  box-shadow: inset 0 1px #fff, 0 9px 18px #35668d48;
+}
+[data-aero-variant="v4"] .sky-stage .shelf::before {
+  width: calc(var(--sky-phone-width) * .83);
+  height: 9px;
+  top: 1px;
+  background: #193f5c85;
+  box-shadow: 0 0 9px #365e7a80;
+}
+
+[data-aero-variant="v4"] .rich-cards {
+  background:
+    radial-gradient(ellipse at 78% 18%, #f9fdffba, transparent 62%),
+    linear-gradient(var(--sky-cloud), var(--sky-horizon));
+}
+
+[data-aero-variant="v4"] .rich-thread {
+  border-color: #8eafcb;
+  background: linear-gradient(#f3faff, #d7eafb);
+  box-shadow: inset 0 0 0 1px #fff, 0 16px 40px #22548132;
+}
+
+[data-aero-variant="v4"] .rich-result:nth-child(3n+1) {
+  background: linear-gradient(157deg, #fdffff, #d5ebfb 75%, #f6fcff);
+}
+
+[data-aero-variant="v4"] .payment-section {
+  border-top-color: #99bddb;
+  background:
+    radial-gradient(ellipse at 78% 55%, #e9f7ff 0%, transparent 61%),
+    linear-gradient(var(--sky-horizon), #a8ceee 58%, var(--sky-footer));
+  color: var(--sky-ink);
+}
+
+[data-aero-variant="v4"] .payment-section h2 em { color: var(--sky-accent); }
+
+html[data-aero-variant="v4"] .checkout-card {
+  --card-ink: var(--sky-ink);
+  --card-base: #d8ebfb;
+  --card-edge: #9cbbd5;
+  --card-sheen: #f5fbff;
+  background: linear-gradient(145deg, var(--card-sheen), var(--card-base) 65%, #f6fbff);
+  box-shadow: inset 0 0 0 2px #f7fcff, 0 18px 52px #194d773b;
+}
+
+[data-aero-variant="v4"] .checkout-merchant {
+  background: linear-gradient(#f6fcff, #e9f5ff 48%, #cee5f8 51%, #dceffc);
+}
+
+[data-aero-variant="v4"] :is(.checkout-merchant, .checkout-summary) { border-bottom-color: #80a5c45c; }
+[data-aero-variant="v4"] :is(.checkout-detail, .checkout-status) { color: #365b78; }
+
+[data-aero-variant="v4"] footer {
+  border-top-color: #9abed9;
+  background: linear-gradient(var(--sky-footer), #e4f3ff);
+}
+
+/* Porcelain. A light hardware showroom inside a clear acrylic frame. */
+[data-aero-variant="v5"] .studio {
+  --hero-ink: #263743;
+  --hero-accent: #236e91;
+  --handset-x: 31%;
+  --handset-top: max(10%, calc(100% - var(--handset-width) * 1.94));
+  background: repeating-linear-gradient(0deg, #e3edf4 0 1px, #edf5f9 2px 4px);
+}
+[data-aero-variant="v5"] .studio .set {
+  inset: 17px clamp(15px, 3.2vw, 46px) 0;
+  border: 1px solid #fff;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 0 0 1px #a7bfcf, 0 5px 22px #6d90aa55;
+}
+[data-aero-variant="v5"] .studio .optics {
+  border-radius: inherit;
+  background:
+    linear-gradient(117deg, transparent 49.8%, #ffffffa3 50%, #e4f6ff73 66%, transparent 66.2%),
+    radial-gradient(ellipse at 21% 42%, #f1ffff 0%, #b4ddeb 32%, transparent 62%),
+    linear-gradient(113deg, #81b5cb, #c6dce5 48%, #fff 76%, #dfe9f0);
+  box-shadow: inset 0 0 0 3px #ffffffa0, inset 0 0 36px #66839949;
+}
+[data-aero-variant="v5"] .intro { left: 53%; width: 43%; }
+[data-aero-variant="v5"] .studio h1 {
+  font-size: clamp(36px, 4.2vw, 68px);
+  text-shadow: 0 1px #fff;
+}
+
+@media (max-width: 900px) and (min-width: 721px) {
+  [data-aero-variant] .mast,
+  [data-aero-variant] .studio { --hero-gutter: 4.5vw; }
+  [data-aero-variant="v5"] .intro { left: 54%; width: 43%; }
+  [data-aero-variant="v1"] .intro { padding-inline: 20px; }
+}
+
+@media (max-width: 720px) {
+  [data-aero-variant] .studio {
+    --handset-width: clamp(238px, 68vw, 282px);
+    --handset-top: clamp(199px, 32%, 222px);
+    --handset-x: 50%;
+    height: clamp(580px, calc(100svh - 56px), 742px);
+  }
+  [data-aero-variant] .mast-end { font-size: 13px; }
+  [data-aero-variant] .studio .intro {
+    top: 22px;
+    left: 50%;
+    width: min(calc(100% - 38px), 465px);
+    padding: 0;
+    text-align: center;
+    transform: translateX(-50%);
+  }
+  [data-aero-variant] .studio h1 { font-size: clamp(33px, 8.2vw, 52px); }
+  [data-aero-variant] .studio .actions { justify-content: center; gap: 7px; margin-top: 13px; }
+  [data-aero-variant] .studio .copy-button,
+  [data-aero-variant] .studio .keiki-link { min-height: 40px; font-size: 13px; padding-inline: 11px; }
+  [data-aero-variant="v1"] .studio .intro { top: 18px; padding: 12px 6px; }
+  [data-aero-variant="v1"] .studio .optics { background-position: 64% center; }
+  [data-aero-variant="v2"] .studio .optics {
+    background-image: linear-gradient(#063d4c 0%, #0a5564cc 32%, #0a55641a 62%), url("./assets/aero-variants/water.webp");
+    background-position: 72% center;
+  }
+  [data-aero-variant="v3"] .studio .intro { top: 36px; }
+  [data-aero-variant="v3"] .studio .set,
+  [data-aero-variant="v5"] .studio .set { inset-inline: 8px; inset-block-start: 10px; }
+  [data-aero-variant="v5"] .studio .intro { top: 29px; }
+}
+
+@media (max-width: 720px) {
+  [data-aero-variant="v4"] .studio {
+    --sky-phone-width: clamp(218px, 59vw, 256px);
+    height: auto;
+  }
+  [data-aero-variant="v4"] .studio .intro { top: auto; }
+  [data-aero-variant="v4"] .studio h1 { font-size: clamp(30px, 8.25vw, 48px); }
+}
