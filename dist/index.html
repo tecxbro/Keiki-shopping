@@ -1,42 +1,36 @@
 <!doctype html>
-<html lang="en" data-commerce="shopify" data-edition="aqua">
+<html lang="en" data-aero-variant="v5">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#d8f2dc">
+<meta name="theme-color" content="#edf5f9">
 <link rel="icon" href="./assets/keiki.svg">
-<script>
-  const query = new URLSearchParams(location.search);
-  if (['clean','poster'].includes(query.get('style'))) location.replace('./poster.html'+location.search+location.hash);
-  const edition = query.get('edition');
-  if (['workbench','spotlight','player'].includes(edition)) document.documentElement.dataset.edition = edition;
-</script>
 <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/display/geist.woff2">
-<link rel="stylesheet" href="./style.css?v=storefront">
+<link rel="stylesheet" href="./style.css">
 <link rel="stylesheet" href="./handsets.css?v=stacked-cards">
+<link rel="stylesheet" href="./aero-variants.css">
 <link rel="stylesheet" href="./agent-copy.css?v=checkout-story">
 <link rel="stylesheet" href="./shopping-showcase.css?v=stacked-cards">
 <link rel="stylesheet" href="./cat-takeover.css?v=checkout-story">
-<link rel="stylesheet" href="/commerce.css?v=shop-results">
 <script type="module" src="./site.js?v=store-kit-2"></script>
 <!-- Keiki search metadata -->
-<title>Bring Your Shopify Store to iMessage | Keiki</title>
-<meta name="description" content="Bring your Shopify store to iMessage with Keiki. Let customers text your shop and compare products in Messages. Explore how Apple Pay works in the conversation.">
+<title>Shopping Agents for iMessage | Keiki · Porcelain</title>
+<meta name="description" content="Build shopping agents for iMessage with Keiki. Swipe through iMessage cards for digital cameras, hotel stays, and flights, and explore Apple Pay checkout.">
 <link rel="canonical" href="https://keiki-cyber-monday.tecxbro.chatgpt.site/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Keiki">
-<meta property="og:title" content="Bring Your Shopify Store to iMessage | Keiki">
-<meta property="og:description" content="Bring your Shopify store to iMessage with Keiki. Let customers text your shop and compare products in Messages. Explore how Apple Pay works in the conversation.">
+<meta property="og:title" content="Shopping Agents for iMessage | Keiki · Porcelain">
+<meta property="og:description" content="Build shopping agents for iMessage with Keiki. Swipe through iMessage cards for digital cameras, hotel stays, and flights, and explore Apple Pay checkout.">
 <meta property="og:url" content="https://keiki-cyber-monday.tecxbro.chatgpt.site/">
 <meta property="og:image" content="https://keiki-cyber-monday.tecxbro.chatgpt.site/assets/rich-cards/swipe-poster.webp">
 <meta property="og:image:alt" content="Three rich cards side by side with camera, hotel, and flight prices">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Bring Your Shopify Store to iMessage | Keiki">
-<meta name="twitter:description" content="Bring your Shopify store to iMessage with Keiki. Let customers text your shop and compare products in Messages. Explore how Apple Pay works in the conversation.">
+<meta name="twitter:title" content="Shopping Agents for iMessage | Keiki · Porcelain">
+<meta name="twitter:description" content="Build shopping agents for iMessage with Keiki. Swipe through iMessage cards for digital cameras, hotel stays, and flights, and explore Apple Pay checkout.">
 <meta name="twitter:image" content="https://keiki-cyber-monday.tecxbro.chatgpt.site/assets/rich-cards/swipe-poster.webp">
 <meta name="twitter:image:alt" content="Three rich cards side by side with camera, hotel, and flight prices">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://keiki-cyber-monday.tecxbro.chatgpt.site/#website","name":"Keiki Cyber Monday","url":"https://keiki-cyber-monday.tecxbro.chatgpt.site/","inLanguage":"en","publisher":{"@id":"https://onkeiki.com/#organization"}},{"@type":"Organization","@id":"https://onkeiki.com/#organization","name":"Keiki","url":"https://onkeiki.com/"},{"@type":"WebPage","@id":"https://keiki-cyber-monday.tecxbro.chatgpt.site/#webpage","url":"https://keiki-cyber-monday.tecxbro.chatgpt.site/","name":"Bring Your Shopify Store to iMessage | Keiki","description":"Bring your Shopify store to iMessage with Keiki. Let customers text your shop and compare products in Messages. Explore how Apple Pay works in the conversation.","inLanguage":"en","isPartOf":{"@id":"https://keiki-cyber-monday.tecxbro.chatgpt.site/#website"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://keiki-cyber-monday.tecxbro.chatgpt.site/#website","name":"Keiki Cyber Monday","url":"https://keiki-cyber-monday.tecxbro.chatgpt.site/","inLanguage":"en","publisher":{"@id":"https://onkeiki.com/#organization"}},{"@type":"Organization","@id":"https://onkeiki.com/#organization","name":"Keiki","url":"https://onkeiki.com/"},{"@type":"WebPage","@id":"https://keiki-cyber-monday.tecxbro.chatgpt.site/#webpage","url":"https://keiki-cyber-monday.tecxbro.chatgpt.site/","name":"Shopping Agents for iMessage | Keiki","description":"Build shopping agents for iMessage with Keiki. Swipe through iMessage cards for digital cameras, hotel stays, and flights, and explore Apple Pay checkout.","inLanguage":"en","isPartOf":{"@id":"https://keiki-cyber-monday.tecxbro.chatgpt.site/#website"}}]}</script>
 <!-- End Keiki search metadata -->
 </head>
 <body>
@@ -49,9 +43,7 @@
   <section class="studio" aria-labelledby="hero-title">
     <div class="instrument" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <div class="intro">
-      <h1 id="hero-title">Bring your Shopify store<br><em>to iMessage.</em></h1>
-      <p class="hero-benefit">Let customers text your shop, compare products,
-        and check out right in the conversation.</p>
+      <h1 id="hero-title">Build shopping agents<br><em>for iMessage.</em></h1>
       <div class="actions">
         <agent-copy></agent-copy>
         <a class="keiki-link" href="https://onkeiki.com/onboarding">Check out Keiki</a>
@@ -63,24 +55,7 @@
       <div class="shelf" aria-hidden="true"></div>
     </div>
   </section>
-  <section class="commerce-intro" aria-labelledby="commerce-title">
-    <div class="commerce-wrap">
-      <div class="commerce-lead">
-        <h2 id="commerce-title">Turn product questions into orders.</h2>
-        <p>When a shopper texts “Is this in stock?” or “Will this fit?”, give them an answer and a way to buy while they’re deciding.</p>
-      </div>
-      <ol class="commerce-grid">
-        <li><h3>Sell from your catalog</h3><p>Connect Shopify so Keiki can answer questions about the products, variants, and availability in your store.</p></li>
-        <li><h3>Help shoppers choose</h3><p>Answer fit, compatibility, and delivery questions, then show relevant options side by side in Messages.</p></li>
-        <li><h3>Give them a way to buy</h3><p>Send a checkout when they’re ready. After the sale, customers can come back to ask for an order update.</p></li>
-      </ol>
-    </div>
-  </section>
-  <section class="rich-cards" id="rich-cards" aria-labelledby="commerce-rich-title">
-    <header class="commerce-rich-heading">
-      <h2 id="commerce-rich-title">Show the products worth buying.</h2>
-      <p>Swipe the cards to see how shoppers can compare prices, options, and details inside Messages.</p>
-    </header>
+  <section class="rich-cards" id="rich-cards" aria-label="Shopping examples in iMessage">
     <div class="rich-threads">
       <article class="rich-thread" data-conversation="digicams" aria-label="Digicams in Messages">
         <header class="rich-thread-header">
@@ -129,51 +104,11 @@
   </section>
   <section class="payment-section" id="checkout" aria-labelledby="checkout-title">
     <div class="payment-section-layout">
-      <div class="commerce-checkout">
-        <h2 id="checkout-title">Apple Pay<br><em>in the thread.</em></h2>
-        <p>Send a payment card with the item and total. On an eligible iMessage line, the shopper can pay with Apple Pay and see when their payment goes through.</p>
-        <p class="commerce-payment-terms"><a href="https://onkeiki.com/blog/apple-pay-in-keiki-vault">Apple Pay setup and eligibility</a></p>
-      </div>
+      <h2 id="checkout-title">Apple Pay<br><em>in the thread.</em></h2>
       <div class="checkout-card checkout-example" data-merchant="genic"></div>
     </div>
   </section>
-  <section class="commerce-proof" aria-label="Keiki platform results">
-    <div class="commerce-wrap">
-      <dl class="commerce-proof-data commerce-grid">
-        <div><dt>7.3s</dt><dd>Median agent reply time</dd></div>
-        <div><dt>99.5%</dt><dd>Of iMessage conversations started by customers</dd></div>
-        <div><dt>23.9h</dt><dd>Median time from setup to the first live user message</dd></div>
-      </dl>
-      <div class="commerce-story">
-        <strong>2×</strong>
-        <p>Revenue for Veeza AI after moving its WhatsApp visa application service to Keiki.</p>
-        <a class="commerce-text-link" href="https://onkeiki.com/blog/veeza-customer-story">Read the Veeza AI story</a>
-      </div>
-    </div>
-  </section>
-  <section class="commerce-platform" aria-labelledby="commerce-platform-title">
-    <div class="commerce-wrap commerce-platform-panel">
-      <div>
-        <span class="commerce-mark" aria-hidden="true"><img src="/assets/keiki.svg" alt="" width="41" height="41"></span>
-        <h2 id="commerce-platform-title">Put Keiki to work for your shop.</h2>
-        <p>Connect Shopify so shoppers can text you about products, place orders, and get help.</p>
-        <a class="commerce-cta" href="https://onkeiki.com/blog/changelog-2026-11-19">Explore Keiki for Shopify</a>
-      </div>
-      <nav class="commerce-industries" aria-label="Keiki by industry">
-        <a href="https://onkeiki.com/directory/build/retail-ecommerce">Retail</a>
-        <a href="https://onkeiki.com/law">Law firms</a>
-        <a href="https://onkeiki.com/for">More industries</a>
-      </nav>
-    </div>
-  </section>
 </main>
-<div class="commerce-variant-links">
-  <nav class="commerce-wrap commerce-switcher" aria-label="Compare iMessage store versions">
-      <a href="/v4/">For Shopify stores</a>
-      <a href="/store/">For existing stores</a>
-      <a href="/first-store/">For first-time sellers</a>
-  </nav>
-</div>
 <footer><a href="https://onkeiki.com/" class="brand" aria-label="Keiki"><img src="./assets/keiki.svg" alt="">keiki</a><a class="foot-link" href="https://onkeiki.com/onboarding">Check out Keiki</a></footer>
 <dialog id="copy-fallback"><form method="dialog"><strong>Copy for agents</strong><button>Done</button></form><textarea readonly aria-label="Keiki agent instructions"></textarea></dialog>
 </body>

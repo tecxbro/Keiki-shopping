@@ -29,7 +29,7 @@ agent-copy{position:relative;display:block}
 .keiki-link{border:1px solid #597a675c;background:linear-gradient(#f6fff6cf,#deefded6);box-shadow:inset 0 1px #fff}
 .copy-button svg{width:15px}
 .set{position:absolute;z-index:0;inset:0;overflow:hidden;background:linear-gradient(to bottom,#def0de,transparent 42%),radial-gradient(ellipse at 50% 135%,#78cbac,#a5ddc4 36%,#d8efdb 73%);pointer-events:none}
-.optics{position:absolute;inset:0;background:url('./assets/display/aqua-studio.webp') center bottom / 100% auto no-repeat;mask-image:linear-gradient(transparent 18%,#000 46%)}
+.optics{position:absolute;inset:0;mask-image:linear-gradient(transparent 18%,#000 46%)}
 .optics i{display:none}
 .receiver{position:absolute;z-index:2;left:50%;top:clamp(256px,19.8vw,305px);width:clamp(280px,24vw,365px);transform:translateX(-50%);pointer-events:auto}
 .shelf{position:absolute;z-index:3;pointer-events:none;bottom:0;left:-1%;width:102%;height:48px;background:linear-gradient(#8ee1b76b,#60ab82d9 5%,#9ed7b4de 9%,#c6efc9 15%,#91c7a9 25%,#709b84 92%,#577762);box-shadow:0 -1px #f1ffeb,inset 0 -1px #557f6b}
@@ -41,99 +41,11 @@ dialog{border:1px solid #8eaa98;max-width:min(470px,90vw);width:440px;border-rad
 .studio{height:calc(var(--phone-top) + var(--phone-width)*1.94 + 36px);min-height:0}
 .receiver{top:var(--phone-top);width:var(--phone-width)}
 .shelf:before{width:calc(var(--phone-width)*1.03)}
-/* Glass Workbench: a machined case with the copy and handset on opposite sides of its central rail. */
-[data-edition=workbench]{--ink:#223844;--accent:#387891}
-[data-edition=workbench] .mast{background:#eff3f2}
-[data-edition=workbench] .studio{height:clamp(710px,77vw,835px);background:#cbd6da}
-[data-edition=workbench] .intro{position:absolute;left:7%;top:30%;width:43%;text-align:left;max-width:650px;margin:0;padding:0}
-[data-edition=workbench] h1{font-size:clamp(55px,5.7vw,89px)}
-[data-edition=workbench] .actions{justify-content:flex-start}
-[data-edition=workbench] .set{inset:20px;border-radius:25px;border:1px solid #92a9b2;background:repeating-linear-gradient(0deg,#ffffff08 0 1px,transparent 1px 3px),linear-gradient(115deg,#f6fbfa,#d7e7e7 38%,#b8cdd4 51%,#e3edef 52%,#8aabb7 88%,#d9ebef);box-shadow:inset 0 0 0 3px #eef4f4,inset 0 0 0 5px #b5c5cc,inset 0 0 60px #88a0aa}
-[data-edition=workbench] .optics{inset:11% 6% 1% 53%;background:repeating-linear-gradient(0deg,transparent 0 20px,#50758440 20px 21px),repeating-linear-gradient(90deg,transparent 0 20px,#50758440 20px 21px),linear-gradient(120deg,#658b96,#c9e5e4);mask:none;border:6px ridge #bed1d8;border-radius:10px;box-shadow:0 4px 12px #23455260}
-[data-edition=workbench] .receiver{top:13%;left:73%;width:clamp(260px,23vw,315px)}
-[data-edition=workbench] .shelf{height:8%;background:linear-gradient(#ebf5f5,#abc2c7 14%,#e0ecee 40%,#a1b8bf 85%,#9eafb4)}
-[data-edition=workbench] .shelf:before{left:73%}
-[data-edition=workbench] .instrument{position:absolute;z-index:2;inset:35px;display:block;pointer-events:none}
-.instrument i{position:absolute;border-radius:50%;width:8px;height:8px;background:linear-gradient(135deg,#f6ffff,#7b9398 45%,#284651 48%,#b0c0c4 57%,#cbdde0);box-shadow:0 0 0 1px #81979a}.instrument i:nth-child(2){right:0}.instrument i:nth-child(3){bottom:0}.instrument i:nth-child(4){bottom:0;right:0}
-/* Aqua Spotlight: the handset sits in the opening of a luminous optical lens. */
-[data-edition=spotlight]{--ink:#e7fff8;--accent:#9de9bc}
-[data-edition=spotlight] .mast{background:#0b3133;border-color:#527466}
-[data-edition=spotlight] .brand img{filter:brightness(0) invert(1)}
-[data-edition=spotlight] .set{background:radial-gradient(ellipse at 50% 80%,#42b99a 0%,#14615f 33%,#0c343c 52%,#071e26 84%)}
-[data-edition=spotlight] .optics{width:min(96vw,1060px);height:auto;aspect-ratio:1;top:35%;bottom:auto;left:50%;transform:translateX(-50%);border-radius:50%;mask:none;border:3px solid #b8ffe0ad;background:repeating-radial-gradient(circle at 50% 56%,transparent 0 46px,#97f1c80f 47px 51px,transparent 53px 64px),radial-gradient(circle at 54% 34%,#97eec079,#79e4b157 25%,#06474955 57%,#173b43d9 65%,#62bda8 69%,#21545d 74%);box-shadow:inset 12px 19px 60px #c1f8bdd4,inset -8px -12px 25px #82c4ce,0 0 40px #74ceb44d}
-[data-edition=spotlight] .shelf{background:linear-gradient(#e3fff5,#80aea9 8%,#153a40 21%,#224b4c)}
-[data-edition=spotlight] .keiki-link{color:#173d2d}
-[data-edition=spotlight] footer{background:#0b2425}
-/* Media Player: blue enamel housing, a recessed portrait monitor, and a patterned speaker grille. */
-[data-edition=player]{--ink:#f1fbff;--accent:#bbecff}
-[data-edition=player] .mast{background:#eaf5fb;color:#163c51}
-[data-edition=player] .studio{margin:20px clamp(12px,3vw,45px);height:clamp(690px,65vw,790px);border-radius:46px;background:linear-gradient(155deg,#b0f6ff,#3684d2 16%,#0853a2 36%,#103e7d 68%,#438ddd);border:2px solid #d0f1fc;box-shadow:inset 0 0 0 2px #528bc6,inset 8px 13px 18px #b7e6ff8a,inset -7px -11px 15px #172d64,0 3px 9px #193d5633}
-[data-edition=player] .intro{position:absolute;top:23%;left:5.5%;margin:0;text-align:left;width:43%;padding:0}
-[data-edition=player] h1{font-size:clamp(56px,5.8vw,90px)}
-[data-edition=player] .actions{justify-content:flex-start}
-[data-edition=player] .keiki-link{color:#184360}
-[data-edition=player] .set{inset:7% 5% 11% 52%;border-radius:27px;border:3px solid #21698c;background:linear-gradient(140deg,#98d8e8,#d3eff7 28%,#8dbfdf 66%,#6eadd6);box-shadow:0 0 0 3px #9ddfff,0 0 0 7px #3c85be,inset 1px 6px 22px #386484}
-[data-edition=player] .optics{inset:0;mask:none;background:repeating-linear-gradient(0deg,transparent 0 4px,#e7ffff24 4px 5px)}
-[data-edition=player] .receiver{left:50%;top:7%;width:clamp(250px,21vw,302px)}
-[data-edition=player] .shelf{height:5%;background:linear-gradient(#7fb4ce,#d1f5ff 8%,#6890ab);opacity:.94}
-[data-edition=player] .instrument{display:block;position:absolute;left:6%;bottom:11%;width:32%;height:34px;background:radial-gradient(#08407b 1.1px,#5c91b9 .1px,transparent 2px) 0 0/7px 7px;opacity:.8}
-[data-edition=player] .instrument i{display:none}
-[data-edition=player] footer{background:#194564}
 @media(max-width:720px){
  :root{--phone-width:258px;--phone-top:215px}
  .mast,footer{height:56px;padding-inline:19px}.mast-end{gap:13px;font-size:12px}.brand{font-size:25px}.brand img{width:29px;height:26px}
  .intro{padding-top:30px}h1{font-size:clamp(41px,8.9vw,60px)}.actions{gap:7px;margin-top:17px}.keiki-link,.copy-button{font-size:13px;min-height:40px;padding-inline:15px}
  .studio{height:calc(var(--phone-top) + var(--phone-width)*1.94 + 33px)}.optics{background-size:auto 70%}
- [data-edition=workbench] .studio,[data-edition=player] .studio{height:740px}
- [data-edition=workbench] .intro,[data-edition=player] .intro{position:relative;inset:auto;width:100%;text-align:center;max-width:none;padding:48px 18px 0}
- [data-edition=workbench] h1,[data-edition=player] h1{font-size:clamp(35px,8.3vw,52px)}
- [data-edition=workbench] .actions,[data-edition=player] .actions{justify-content:center}
- [data-edition=workbench] .set{inset:10px}[data-edition=workbench] .optics{inset:29% 6% 4%}
- [data-edition=workbench] .receiver{left:50%;top:30%;width:240px}[data-edition=workbench] .shelf:before{left:50%}
- [data-edition=player] .studio{margin:8px;border-radius:32px;height:758px}
- [data-edition=player] .intro{padding-top:31px}
- [data-edition=player] .set{inset:24% 8% 8%;border-radius:22px}
- [data-edition=player] .receiver{width:232px;top:3%}
- [data-edition=player] .instrument{display:none}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-[data-edition=aqua] .optics{background-position:center calc(100% + 5vw)}
-[data-edition=aqua] .shelf{inset:0;width:100%;height:100%;background:url('./assets/display/aqua-studio.webp') center calc(100% + 5vw)/100% auto no-repeat;box-shadow:none;mask-image:linear-gradient(to bottom,transparent calc(100% - 2.55vw),black calc(100% - 2.35vw))}
-[data-edition=aqua] .shelf:before{display:none}
-@media(max-width:720px){
- [data-edition=aqua] .optics,[data-edition=aqua] .shelf{background-size:auto 480px;background-position:center calc(100% + 55px)}
- [data-edition=aqua] .shelf{mask-image:linear-gradient(to bottom,transparent calc(100% - 21px),black calc(100% - 19px))}
-}
-@media(max-width:720px){
- [data-edition=aqua] .optics,[data-edition=aqua] .shelf{background-image:url('./assets/display/aqua-studio-mobile.webp');background-size:auto 87%;background-position:center calc(100% + 12vw)}
- [data-edition=aqua] .shelf{mask-image:linear-gradient(to bottom,transparent calc(100% - 38px),black calc(100% - 36px))}
-}
-@media(min-width:721px){
- :root{--phone-top:clamp(257px,22.2vw,365px)}
- [data-edition=aqua] .optics{inset:auto 0 -5vw;aspect-ratio:1600/750;background-size:100% 100%;background-position:center;mask-image:linear-gradient(transparent,black 22%)}
-}
 h1,h2{letter-spacing:-.054em}
-@media(max-width:720px){
- [data-edition=aqua] .optics{inset:auto 0 -12vw;height:87%;background-size:auto 100%;background-position:center;mask-image:linear-gradient(transparent,black 20%)}
-}
-@media(max-width:720px){
- [data-edition=aqua] h1,[data-edition=spotlight] h1{font-size:clamp(29px,8.75vw,49px)}
- [data-edition=player] .set{top:28%}
-}
-
-.hero-benefit {
-  max-width: 35rem;
-  margin: 12px auto 0;
-  font-size: clamp(15px, 1.65vw, 19px);
-  line-height: 1.4;
-  text-wrap: balance;
-}
-
-[data-edition="aqua"] .studio:has(.hero-benefit) {
-  --phone-top: clamp(275px, 26.4vw, 400px);
-}
-
-@media (max-width: 720px) {
-  [data-edition="aqua"] .studio:has(.hero-benefit) { --phone-top: 248px; }
-  [data-edition="aqua"] .studio:has(.hero-benefit) h1 { font-size: clamp(25px, 7.65vw, 44px); }
-}
