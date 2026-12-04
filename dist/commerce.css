@@ -96,7 +96,7 @@
 }
 .commerce-checkout p { margin-top: 16px; }
 .commerce-checkout .commerce-payment-terms { font-size: 14px; }
-.commerce-payment-terms a, .commerce-note a, .commerce-text-link {
+.commerce-payment-terms a, .commerce-text-link {
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-thickness: 1px;
@@ -118,7 +118,6 @@
   font-variant-numeric: tabular-nums;
 }
 .commerce-proof-data dd { margin: 9px 0 0; line-height: 1.4; }
-.commerce-note { font-size: 13px; line-height: 1.45; }
 .commerce-story {
   display: grid;
   grid-template-columns: auto 1fr auto;
