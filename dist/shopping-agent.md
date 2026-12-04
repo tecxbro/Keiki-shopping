@@ -1,14 +1,14 @@
 # Bring my store to iMessage with Keiki
 
-You are the builder working with the store owner. Build a shopping assistant for the owner's actual store. A shopper should be able to text what they want, swipe through real products, choose a specific variant, and get the right checkout. Use these instructions to set it up, test it and hand it over. Start with the owner's store, even if the campaign page you came from features cameras.
+You are the builder working with the store owner. Set up an iMessage shopping assistant for the owner's catalog, whether they use Shopify, sell through another platform, or are launching their first store. A shopper should be able to text what they want, swipe through real products, choose a specific variant, and get the right checkout. Use the owner's products and policies throughout setup and testing.
 
 ## 1. Start the conversation with the owner
 
-For a new setup, send only this opening message and wait for the owner's reply:
+When the owner has not already told you what they sell or how their store is set up, send this opening message and wait for their reply:
 
 > Let’s set up your store. You can send me a link to your shop, or we can start from scratch. What works for you?
 
-Follow their lead. If they share a link, open the shop and use its catalog, shipping and return pages to find the details yourself. Show one real product with its photo, variant and price so the owner can flag a mismatch. If they want to start from scratch, ask “What would you like to sell first?” and build from that answer. If they have already supplied a link or chosen a path, continue from there.
+If they share a link, open the shop and use its catalog, shipping and return pages to find the details yourself. Show one real product with its photo, variant and price so the owner can flag a mismatch. If they already sell and have no public storefront, ask what catalog, product feed or inventory system they use. If they want to start from scratch, ask “What would you like to sell first?” and build from that answer. Use any shop details the owner has already provided.
 
 Ask one short question at a time, only when its answer is needed for the next step. As setup progresses, establish the market and currency, fulfillment, tone, human contact and checkout method. For a new catalog, work through the first product together before adding more. Collect its name, options, price, availability and authorized photo as needed, along with any SKU or purchase URL the owner already has. An item can start in inquiry mode until it has a checkout link.
 

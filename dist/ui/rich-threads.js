@@ -5,16 +5,16 @@ const examples = {
   digicams: {
     cards: digicams.map(({name, seller, price, date, photo})=>({name, seller, price, detail:date.startsWith('Ships')?date:'Delivery '+date, photo:'/assets/aero/'+photo, product:true})),
   },
-  hotels: {
+  clothing: {
     cards: [
-      {name:'Palm Springs, CA', seller:'Hotel stay', price:'$224 / night', detail:'Pool access · Free cancellation', photo:'/assets/stay-3.webp'},
-      {name:'Lake Tahoe, CA', seller:'Hotel stay', price:'$287 / night', detail:'Lakefront · Breakfast included', photo:'/assets/stay-5.webp'}
+      {name:'Garment Dye Tee', seller:'Los Angeles Apparel', price:'$26.00', detail:'Black · Heavyweight cotton', photo:'/assets/retail/garment-dye-tee.webp', product:true},
+      {name:'Her Tee', seller:'Le Bon Shoppe', price:'$54.00', detail:'Rose Tea · Cotton', photo:'/assets/retail/her-tee.webp', product:true}
     ]
   },
-  flights: {
+  drinkware: {
     cards: [
-      {name:'Los Angeles to Honolulu', seller:'Nonstop flight', price:'$248', detail:'May 14 · LAX 09:10 · HNL 12:05', photo:'/assets/rich-cards/honolulu.webp'},
-      {name:'San Francisco to Seattle', seller:'Nonstop flight', price:'$128', detail:'May 16 · SFO 08:25 · SEA 10:32', photo:'/assets/rich-cards/seattle.webp'}
+      {name:'Travel Tumbler', seller:'KINTO', price:'$34.20', detail:'Ash green · 350 mL', photo:'/assets/retail/travel-tumbler.webp', product:true},
+      {name:'Day Off Tumbler', seller:'KINTO', price:'$39.40', detail:'Pink · 500 mL', photo:'/assets/retail/day-off-tumbler.webp', product:true}
     ]
   }
 };

@@ -1,4 +1,4 @@
-export const instructionsUrl = new URL('../shopping-agent.md?v=store-kit-2', import.meta.url);
+export const instructionsUrl = new URL('../shopping-agent.md?v=any-store', import.meta.url);
 let cachedText;
 let pending;
 

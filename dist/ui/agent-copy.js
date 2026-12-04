@@ -1,4 +1,4 @@
-import { instructionsUrl, loadInstructions, readyInstructions } from './agent-instructions.js?v=store-kit-2';
+import { instructionsUrl, loadInstructions, readyInstructions } from './agent-instructions.js?v=any-store';
 
 const template = document.createElement('template');
 template.innerHTML = `
