@@ -106,8 +106,6 @@
   background: radial-gradient(ellipse at 55% 16%, #fff, transparent 65%), linear-gradient(var(--commerce-lower), var(--commerce-top) 80%);
 }
 [data-aero-variant="v4"][data-commerce] .commerce-proof { background-color: var(--sky-footer); }
-.commerce-proof .commerce-lead { margin-bottom: 25px; }
-.commerce-data-title { margin: 0 0 10px; font-size: 16px; }
 .commerce-proof-data { margin: 0; }
 .commerce-proof-data > div {
   padding: clamp(17px, 2.8vw, 32px);
@@ -163,9 +161,6 @@
   box-shadow: inset 0 0 0 2px #ffffffbd, 0 8px 18px var(--commerce-shadow);
 }
 .commerce-mark img { width: 41px; height: 41px; }
-.commerce-platform-panel dl { margin: 8px 0 0; }
-.commerce-platform-panel dt { border-top: 1px solid var(--commerce-edge); padding-top: 14px; font-weight: 700; }
-.commerce-platform-panel dd { margin: 4px 0 15px; line-height: 1.5; }
 .commerce-cta {
   display: inline-flex;
   align-items: center;
@@ -185,12 +180,14 @@
 .commerce-industries {
   display: grid;
   gap: 8px;
-  margin-top: 20px;
+  align-self: center;
 }
 .commerce-industries a {
-  display: grid;
-  gap: 3px;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
   padding: 10px 13px;
+  font-weight: 650;
   border: 1px solid var(--commerce-edge);
   border-radius: 12px;
   background: linear-gradient(#fff, var(--commerce-top));
@@ -233,5 +230,4 @@
 }
 @media (max-width: 560px) {
   .commerce-checkout p { margin-inline: auto; }
-  .commerce-platform-panel dl { margin: 0; }
 }
